@@ -10,7 +10,7 @@
 
 ### Next Upgrades: 
 
-**v0.5.0:** MVP becomes available
+**0.5.0:** MVP becomes available
 
 Holding on upgrades to ensure MVP is available next. 
 

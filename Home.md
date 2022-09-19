@@ -10,6 +10,8 @@ Welcome to my Projects All information on current projects are all below
 
 [Timer](https://github.com/Thalmize/MyProjects/wiki/Timer)
 
+[Blackjack C#](https://github.com/Thalmize/MyProjects/wiki/Blackjack)
+
 ## Link to Projects (Finished / Decommissioned):
 
 [Data Explorer](https://github.com/Thalmize/MyProjects/wiki/Data-Explorer-(Decommished))

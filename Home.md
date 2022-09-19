@@ -14,7 +14,7 @@ Welcome to my Projects All information on current projects are all below
 
 [Billable Hours](https://github.com/Thalmize/MyProjects/wiki/Billable-Hours)
 
-[Stat Tracking Program](https://github.com/Thalmize/MyProjects/wiki/Stat-Tracking-Program-1.0.0)
+[Stat Tracking Program 1.0.0](https://github.com/Thalmize/MyProjects/wiki/Stat-Tracking-Program-1.0.0)
 
 ## Link to Projects (Finished / Decommissioned):
 

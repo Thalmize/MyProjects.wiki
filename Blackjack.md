@@ -1,3 +1,5 @@
+*note application is not available, need to figure out how to reduce its size*
+
 # Application: Blackjack
 
 **Current Version:** N/A

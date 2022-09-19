@@ -1,4 +1,4 @@
-## Application: Timer
+# Application: Timer
 
 **Current Version:** N/A
 

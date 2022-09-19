@@ -12,6 +12,8 @@ Welcome to my Projects All information on current projects are all below
 
 [Blackjack C#](https://github.com/Thalmize/MyProjects/wiki/Blackjack)
 
+[Billable Hours](https://github.com/Thalmize/MyProjects/wiki/Billable-Hours)
+
 ## Link to Projects (Finished / Decommissioned):
 
 [Data Explorer](https://github.com/Thalmize/MyProjects/wiki/Data-Explorer-(Decommished))

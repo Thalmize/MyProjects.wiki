@@ -23,3 +23,5 @@ Welcome to my Projects All information on current projects are all below
 [Billable Hours](https://github.com/Thalmize/MyProjects/wiki/Billable-Hours)
 
 [Dice Rolling](https://github.com/Thalmize/MyProjects/wiki/Dice-Rolling)
+
+[Rock Paper Scissors](https://github.com/Thalmize/MyProjects/wiki/Rock-Paper-Scissors)
